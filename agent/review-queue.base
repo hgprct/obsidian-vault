@@ -1,0 +1,13 @@
+filters:
+  and:
+    - file.inFolder("agent")
+    - 'status == "unreviewed"'
+views:
+  - type: table
+    name: Unreviewed
+    order:
+      - file.name
+      - source
+      - project
+      - date
+      - status

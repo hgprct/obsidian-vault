@@ -1,1 +1,6 @@
-{}
+{
+  "defaultViewMode": "source",
+  "tabSize": 8,
+  "readableLineLength": false,
+  "attachmentFolderPath": "images"
+}

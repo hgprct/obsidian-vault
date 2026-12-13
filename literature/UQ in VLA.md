@@ -1,20 +1,32 @@
 
-| Paper                                                                                                | Year | Venue     | Accept     | Sim | IRL | offline IRL |
-| ---------------------------------------------------------------------------------------------------- | ---- | --------- | ---------- | --- | --- | ----------- |
-| Confidence Calibration in Vision-Language-Action Models                                              | 2025 | ICLR      | No         | Yes | No  | No          |
-| Evaluating Uncertainty and Quality of Vision-Language-Action-enabled Robots                          | 2025 | None      | -          | Yes | No  | No          |
-| Temporal Difference Calibration in Sequential Tasks: Application to Vision-Language-Action Models    | 2026 | ICML      | Yes        | Yes | No  | Yes (SAFE)  |
-| UNCERTAINTY QUANTIFICATION FOR FLOW-BASED<br>GENERALIST ROBOT POLICIES                               | 2026 | ICLR 2027 | -          | Yes | Yes | No          |
-| Perturbation-Based Epistemic Uncertainty for Failure Detection in<br>Vision-Language-Action Models   | 2026 | None      | -          | Yes | No  | No          |
-| SCALE: Self-uncertainty Conditioned Adaptive Looking and Execution for Vision-Language-Action Models | 2026 | ICML      | Yes (Spot) | Yes | Yes | No          |
-| UAOR: Uncertainty-aware Observation Reinjection for Vision-Language-Action Models                    | 2026 | ICLR      | No         | Yes | Yes | No          |
+| Paper                                                                                                  | Year | Venue       | IRL           | TLDR                                                                                                                                                     |
+| ------------------------------------------------------------------------------------------------------ | ---- | ----------- | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Confidence Calibration in Vision-Language-Action Models                                                | 2025 | None        | No            | First systematic calibration study of VLAs, with prompt ensembles and action-wise Platt scaling as fixes                                                 |
+| Evaluating Uncertainty and Quality of Vision-Language-Action-enabled Robots                            | 2025 | None        | No            | Proposes eight uncertainty and five quality metrics for VLA manipulation                                                                                 |
+| Temporal Difference Calibration in Sequential Tasks: Application to Vision-Language-Action Models      | 2026 | ICML        | Yes (offline) | Links sequential Brier score to the value function, so TD learning calibrates task-success confidence over an episode                                    |
+| UNCERTAINTY QUANTIFICATION FOR FLOW-BASED<br>GENERALIST ROBOT POLICIES                                 | 2026 | ICLR 2027   | Yes           | Epistemic uncertainty from velocity-field disagreement across a small ensemble, used for failure detection and active fine-tuning                        |
+| Perturbation-Based Epistemic Uncertainty for Failure Detection in Vision-Language-Action Models        | 2026 | None        | No            | Targets regression- and flow-based VLAs, where explicit predictive probabilities are unavailable                                                         |
+| ReconVLA: An Uncertainty-Guided and Failure-Aware Vision-Language-Action Framework for Robotic Control | 2026 | CoRL2026    | Yes           | Conformal quantile regression on action predictions plus state-space conformal outlier detection                                                         |
+| Shifting Uncertainty to Critical Moments: Towards Reliable Uncertainty Quantification for VLA Model    | 2026 | None        | No            | Rollout-level UQ for long-horizon manipulation built on per-DoF token entropy                                                                            |
+| VLAConf: Calibrated Task-Success Confidence for Vision-Language-Action Models                          | 2026 | None        | Yes           | Calibrated task-success confidence from representation-level scores learned from successful demonstrations                                               |
+| LM-X: Explainable Vision–Language–Action Modeling via Progress, Event, and Uncertainty Prediction      | 2026 | None        | Yes           | A VLA pretrained with a native heteroscedastic action-uncertainty head, plus progress and event prediction; uncertainty gradients give failure lead time |
+| SCALE: Self-uncertainty Conditioned Adaptive Looking and Execution for Vision-Language-Action Models   | 2026 | ICML (spot) | Yes           | Uses self-uncertainty to modulate action sampling and perception at test time                                                                            |
+| UAOR: Uncertainty-aware Observation Reinjection for Vision-Language-Action Models                      | 2026 | None        | Yes           | Uses layer-wise “Action Entropy” to decide when to reinject observations (adjacent: uncertainty drives inference, not monitoring)                        |
 
-# Failure detection
-| Paper                                                                                    | Year | Venue   | Accept | Sim | IRL | offline IRL |
-| ---------------------------------------------------------------------------------------- | ---- | ------- | ------ | --- | --- | ----------- |
-| SAFE: Multitask Failure Detection for Vision-Language-Action Models                      | 2025 | NeurIPS | Yes    | Yes | Yes | No          |
-| Failure Prediction at Runtime for Generative Robot Policies                              | 2025 | NeurIPS | Yes    | Yes | Yes | No          |
-| Hide-and-Seek in Trajectories: Discovering Failure<br>Signals for VLA Runtime Monitoring | 2026 | NeurIPS | Yes    | Yes | Yes | No          |
+# VLA Failure detection / runtime monitoring
+
+| Paper                                                                                            | Year | Venue   | IRL | TLDR                                                                                                                                          |
+| ------------------------------------------------------------------------------------------------ | ---- | ------- | --- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| SAFE: Multitask Failure Detection for Vision-Language-Action Models                              | 2025 | NeurIPS | Yes | Hidden-state probe with functional-conformal time-varying thresholds; the baseline most later work builds on                                  |
+| Failure Prediction at Runtime for Generative Robot Policies                                      | 2025 | NeurIPS | Yes | RND-based OOD detection plus action-chunk entropy, conformally calibrated, no failure data; for generative IL policies, not VLAs specifically |
+| Hide-and-Seek in Trajectories: Discovering FailureSignals for VLA Runtime Monitoring             | 2026 | NeurIPS | Yes | Finds failure-indicative actions from trajectory-level labels only; tested on OpenVLA, π0, π0.5                                               |
+| FailureSpot: Label-Efficient Timestamp-Level Failure Detection for Vision-Language-Action Models | 2026 | None    | No  | Label-efficient timestamp-level failure detection, aiming to find when a failure starts                                                       |
+| SAFECAST: Robust Failure Detection for VLA Policies with Contrast-Set Training and Calibration   | 2026 | None    | Yes | Contrast-set training and calibration to make SAFE robust to deployment-time shift                                                            |
+| VLA-FAIL: Efficient Task Failure Detection for Finetuned Vision-Language-Action Models           | 2026 | CoRL    | Yes | Feature-Mahalanobis distance plus action-chunk consistency; needs no failure data and adds minimal overhead                                   |
+| ActProbe: Action-Space Probe for Early Failure Detection of Generative Robot Policies            | 2026 | none    | No  | Action-space probe for early failure detection of generative policies                                                                         |
+|                                                                                                  |      |         |     |                                                                                                                                               |
+|                                                                                                  |      |         |     |                                                                                                                                               |
+|                                                                                                  |      |         |     |                                                                                                                                               |
 
 On WAM 
 
