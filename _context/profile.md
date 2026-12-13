@@ -3,15 +3,8 @@ type: context
 author: me
 updated:
 ---
-
-# Profile (tier 1, always loaded)
-
-> Write this yourself (L0). Keep the whole of `_context/` under about one page of reading. Delete these prompts as you fill each part.
-
 ## Who I am
-- PhD stage, lab, supervisor:
-- Background (math / CS):
-- What I'm strong at, and where I need an agent to slow down and explain (e.g. engineering):
+- PhD student Math background (probability, measure theory). Comfortable with diffusion theory; less experienced in software engineering and HPC
 
 ## Current research
 - Main direction:
