@@ -3,18 +3,7 @@ type: context
 author: me
 updated:
 ---
-## Who I am
-- PhD student Math background (probability, measure theory). Comfortable with diffusion theory; less experienced in software engineering and HPC
-
-## Current research
-- Main direction:
-- Active projects (one line each, link to `projects/<name>/brief.md`):
-
-## How I want to work with AI
-- What I always do myself:
-- What I'm happy to delegate:
-- How I want explanations (level of detail, math vs code first):
-
-## Machines
-- MacBook and Ubuntu PC: thinking, reading, writing (Claude Desktop)
-- DALIA (IDRIS, GB200, ARM/aarch64, Slurm): code and experiments (Claude Code)
+I am a PhD student Math background (probability, measure theory). Comfortable with diffusion theory; less experienced in software engineering and HPC
+My main direction of research is discrete diffusion models for various modalities (text, actions...). I try to work as much as possible on the inference side.
+I write my own take before asking for a critique. Ask before large refactors. Explain any non-obvious line of code you write.
+Compute is limited: prefer small pilots and say what a run costs before suggesting it.
